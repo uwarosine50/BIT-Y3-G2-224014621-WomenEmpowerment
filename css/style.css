@@ -1,0 +1,633 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff8fc;
+    color: #333;
+}
+
+.navbar {
+    background: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px #ddd;
+}
+
+.logo {
+    color: #762b78;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #e34b91;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #d63384;
+}
+
+.nav-btn, .btn {
+    background: #9b3c91;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background: linear-gradient(120deg, #fce4f1, #ead9f7);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h4 {
+    color: #a33b87;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #a33b87;
+}
+
+.hero p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.secondary {
+    background: #e34b91;
+}
+
+.features {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.features h2 {
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px #ddd;
+}
+
+.card h3 {
+    color: #9b3c91;
+    margin-bottom: 15px;
+}
+
+.form-container {
+    background: white;
+    max-width: 450px;
+    margin: 60px auto;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px #ddd;
+}
+
+.form-container h2 {
+    color: #9b3c91;
+    margin-bottom: 15px;
+}
+
+.form-container label {
+    display: block;
+    margin-top: 15px;
+}
+
+.form-container input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.form-container button {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.error {
+    color: red;
+    margin: 15px 0;
+}
+
+footer {
+    background: #542454;
+    color: white;
+    text-align: center;
+    padding: 35px;
+    line-height: 2;
+}
+
+@media(max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+.dashboard,
+.courses-section {
+    padding: 50px 8%;
+}
+
+.dashboard h1,
+.courses-section h1 {
+    color: #873b82;
+    margin-bottom: 15px;
+}
+
+.dashboard .cards,
+.courses-section .cards {
+    margin-top: 35px;
+}
+
+.success {
+    background: #d4edda;
+    color: #155724;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 6px;
+}
+
+.progress {
+    height: 12px;
+    background: #eee;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+.progress-bar {
+    height: 12px;
+    background: #a33b87;
+    border-radius: 10px;
+}
+
+.welcome-box {
+    background: #f5e4f3;
+    padding: 35px;
+    margin-top: 40px;
+    border-radius: 12px;
+}
+
+.welcome-box h2 {
+    color: #873b82;
+    margin-bottom: 15px;
+}
+
+.card button {
+    margin-top: 15px;
+}
+
+
+
+/* CERTIFICATE DESIGN */
+
+.certificate-section {
+    padding: 50px 7%;
+    text-align: center;
+}
+
+.certificate-section > h1 {
+    color: #762b78;
+    font-size: 32px;
+}
+
+.certificate-intro {
+    margin: 15px 0 35px;
+}
+
+.certificate {
+    max-width: 950px;
+    margin: 35px auto;
+    padding: 45px;
+    background: white;
+    border: 12px double #9b3c91;
+    outline: 2px solid #e34b91;
+    outline-offset: -20px;
+    box-shadow: 0 5px 20px #ddd;
+}
+
+.certificate-header h1 {
+    color: #762b78;
+    font-size: 32px;
+    letter-spacing: 3px;
+}
+
+.certificate-header p {
+    color: #e34b91;
+    font-weight: bold;
+    margin: 10px 0 35px;
+}
+
+.certificate-body h2 {
+    color: #762b78;
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.certificate-body h3 {
+    color: #e34b91;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.certificate-body p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 15px 0;
+}
+
+.woman-name {
+    color: #9b3c91;
+    font-size: 36px;
+    text-transform: uppercase;
+    border-bottom: 2px solid #e34b91;
+    display: inline-block;
+    padding: 10px 30px;
+    margin: 20px 0;
+}
+
+.course-name {
+    color: #762b78;
+    font-size: 26px;
+    margin: 20px 0;
+}
+
+.certificate-footer {
+    display: flex;
+    justify-content: space-around;
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.certificate-footer strong {
+    color: #762b78;
+}
+
+.certificate-footer p {
+    font-size: 13px;
+}
+
+.print-button {
+    margin-top: 30px;
+}
+
+.no-certificate {
+    background: white;
+    max-width: 600px;
+    padding: 40px;
+    margin: 30px auto;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px #ddd;
+}
+
+.no-certificate h2 {
+    color: #762b78;
+    margin-bottom: 15px;
+}
+
+.no-certificate p {
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+
+@media print {
+
+    body {
+        background: white !important;
+    }
+
+    .navbar,
+    footer,
+    .no-print,
+    .certificate-section > h1,
+    .certificate-intro {
+        display: none !important;
+    }
+
+    .certificate-section {
+        padding: 0;
+    }
+
+    .certificate {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        box-shadow: none;
+        page-break-after: always;
+    }
+
+    @page {
+        size: landscape;
+        margin: 10mm;
+    }
+}
+
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    background: #fff8fc;
+    line-height: 1.6;
+}
+
+section {
+    padding: 65px 8%;
+}
+
+h2 {
+    font-size: 30px;
+    color: #85266f;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.small-title {
+    display: block;
+    text-align: center;
+    color: #bd55a2;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(120deg, #76245f, #c45aa5);
+    color: white;
+    text-align: center;
+    padding: 110px 8%;
+}
+
+.hero-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.hero h1 {
+    font-size: 43px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    margin-top: 25px;
+}
+
+.btn-primary,
+.btn-outline {
+    display: inline-block;
+    padding: 13px 28px;
+    margin: 8px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: white;
+    color: #85266f;
+}
+
+.btn-primary:hover {
+    background: #f4d9ed;
+}
+
+.btn-outline {
+    border: 2px solid white;
+    color: white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: #85266f;
+}
+
+/* ABOUT */
+.about-section {
+    background: white;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.about-content p {
+    margin: 12px 0;
+    font-size: 16px;
+}
+
+/* CATEGORIES */
+.categories-section {
+    background: #fff8fc;
+    text-align: center;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.category-card {
+    background: white;
+    padding: 35px 15px;
+    border-radius: 12px;
+    border-bottom: 4px solid #b94a9a;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.13);
+}
+
+.category-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.category-card h3 {
+    color: #85266f;
+    font-size: 18px;
+}
+
+/* FINAL CTA */
+.cta-section {
+    background: linear-gradient(120deg, #76245f, #c45aa5);
+    color: white;
+    text-align: center;
+}
+
+.cta-section h2 {
+    color: white;
+}
+
+.cta-section p {
+    margin-bottom: 25px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    section {
+        padding: 45px 5%;
+    }
+}
+
+
+.certificate-page {
+    width: min(1100px, 94%);
+    margin: 42px auto 60px;
+    padding: 10px 0 35px;
+}
+.certificate-heading { text-align: center; margin-bottom: 28px; }
+.certificate-heading h1 { color: #5a189a; font-size: clamp(26px, 4vw, 36px); margin-bottom: 7px; }
+.certificate-heading p { color: #665b70; }
+.certificate {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 13px;
+    background: linear-gradient(135deg, #b8860b, #fff0ad 25%, #d4af37 55%, #fff0ad 80%, #b8860b);
+    box-shadow: 0 15px 38px rgba(36, 12, 54, .18);
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+}
+.certificate-inner {
+    position: relative;
+    min-height: 610px;
+    padding: 42px clamp(20px, 5vw, 65px);
+    text-align: center;
+    background: #fffefa;
+    border: 5px double #6a1b9a;
+    outline: 1px solid #d4af37;
+    outline-offset: -13px;
+}
+.certificate-top h2 { color: #4a176f; font-size: clamp(18px, 3vw, 26px); letter-spacing: 2px; margin-bottom: 7px; }
+.certificate-top p { color: #a77b13; font-size: 12px; font-weight: 700; letter-spacing: 4px; }
+.trophy { font-size: 48px; margin: 17px 0 8px; }
+.certificate-inner > h1 { color: #4a176f; font-family: Georgia, serif; font-size: clamp(38px, 6vw, 58px); letter-spacing: 5px; line-height: 1.1; margin: 5px 0; }
+.certificate-inner > h3 { color: #b08419; font-size: 17px; letter-spacing: 3px; margin: 8px 0 25px; }
+.presented-text { color: #5f5665; font-size: 17px; margin: 10px 0; }
+.student-name { display: inline-block; color: #6a1b9a; font-family: Georgia, serif; font-size: clamp(25px, 4vw, 36px); margin: 12px 0 16px; padding: 0 28px 9px; border-bottom: 2px solid #d4af37; }
+.certificate-inner > p { color: #514858; }
+.course-title { color: #4a176f; font-family: Georgia, serif; font-size: clamp(23px, 3.5vw, 31px); margin: 10px 0 13px; }
+.completed-message { color: #a77b13 !important; font-size: 12px; font-weight: 800; letter-spacing: 2px; }
+.congratulations { max-width: 650px; margin: 17px auto 20px; line-height: 1.7; }
+.certificate-info { display: flex; justify-content: space-around; gap: 25px; flex-wrap: wrap; margin: 30px auto 15px; }
+.certificate-info > div { min-width: 210px; }
+.certificate-info strong { color: #4a176f; display: block; }
+.certificate-info p { color: #514858; margin-top: 6px; overflow-wrap: anywhere; }
+.signature { width: min(310px, 90%); margin: 27px auto 0; color: #514858; }
+.signature p { border-top: 1px solid #756b7b; padding-top: 7px; margin: 5px 0; }
+.signature strong { color: #4a176f; font-size: 14px; }
+.certificate-buttons { text-align: center; margin: 25px auto 0; }
+.print-certificate, .back-courses {
+    display: inline-block; margin: 5px; padding: 12px 23px; border: 0; border-radius: 7px;
+    background: #7b2cbf; color: #fff; text-decoration: none; font-weight: 700; cursor: pointer;
+}
+.print-certificate:hover, .back-courses:hover { background: #5a189a; }
+.no-certificate { max-width: 650px; margin: 35px auto; padding: 35px; background: #fff; border-radius: 12px; text-align: center; box-shadow: 0 5px 22px rgba(0,0,0,.08); }
+.no-certificate h2 { color: #5a189a; margin-bottom: 12px; }
+.no-certificate p { margin-bottom: 20px; }
+@media (max-width: 650px) {
+    .certificate-inner { min-height: auto; padding: 35px 20px; }
+    .certificate-top p { letter-spacing: 2px; }
+    .certificate-info { margin-top: 22px; }
+}
+@media print {
+    @page { size: landscape; margin: 8mm; }
+    body { background: #fff !important; }
+    header, footer, .certificate-heading, .certificate-buttons { display: none !important; }
+    main { padding: 0 !important; }
+    .certificate-page { width: 100%; margin: 0; padding: 0; }
+    .certificate { max-width: none; margin: 0; box-shadow: none; page-break-inside: avoid; }
+    .certificate-inner { min-height: 0; padding: 30px 35px; }
+    * { print-color-adjust: exact !important; -webkit-print-color-adjust: exact !important; }
+}
