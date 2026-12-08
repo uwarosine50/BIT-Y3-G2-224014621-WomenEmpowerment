@@ -1,5 +1,7 @@
 # Women Empowerment Courses System
 
+[Download the project demo video (MP4)](https://github.com/uwarosine50/uwarosine50-uwarosine50-BIT-Y3-G2-224014621-WomenEmpowerment/releases/download/demo-video/demo_video.of.my.project.mp4)
+
 ## 1. Project Title
 
 **Women Empowerment Courses System**
