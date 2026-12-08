@@ -1,0 +1,30 @@
+name: Publish demo video
+
+on:
+  push:
+    tags:
+      - demo-video
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository with LFS files
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Verify demo video is available
+        run: test -s "demo_video of my project.mp4"
+
+      - name: Publish downloadable release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${GITHUB_REF_NAME}" \
+            "demo_video of my project.mp4" \
+            --title "Women Empowerment System Demo Video" \
+            --notes "Download the project demonstration video here. This release asset is provided for easy access without Git LFS."
